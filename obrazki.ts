@@ -18,7 +18,7 @@ namespace obrazki {
     /**
      * Gdy użyjesz żelaznego kilofa
      */
-    //% block="⛏ kilof"
+    //% block="⛏️ kilof"
     export function gdyKilof(handler: () => void) {
         player.onItemInteracted(IRON_PICKAXE, function () {
             if (trwa) return
@@ -31,7 +31,7 @@ namespace obrazki {
     /**
      * Gdy użyjesz diamentowego miecza
      */
-    //% block="🗡 miecz"
+    //% block="🗡️ miecz"
     export function gdyMiecz(handler: () => void) {
         player.onItemInteracted(DIAMOND_SWORD, function () {
             if (trwa) return
@@ -41,7 +41,7 @@ namespace obrazki {
         })
     }
 
-    //% block="🏟 arena"
+    //% block="🏟️ arena"
     export function arena() {
         kuznia.zbudujArene()
     }
