@@ -1,35 +1,6 @@
 /**
- * Zwycięstwo – kolorowe fajerwerki w kształtach i deszcz diamentów
+ * Pokaz zwycięstwa (ukryty, bez zakładki) – używa go bloczek „fajerwerki” z Kuźni
  */
-enum KsztaltFajerwerku {
-    //% block="kula"
-    Kula = 0,
-    //% block="pierścień"
-    Pierscien = 1,
-    //% block="gwiazda"
-    Gwiazda = 2,
-    //% block="serce"
-    Serce = 3
-}
-
-enum KolorFajerwerku {
-    //% block="czerwony"
-    Czerwony = 0,
-    //% block="pomarańczowy"
-    Pomaranczowy = 1,
-    //% block="złoty"
-    Zloty = 2,
-    //% block="zielony"
-    Zielony = 3,
-    //% block="niebieski"
-    Niebieski = 4,
-    //% block="fioletowy"
-    Fioletowy = 5,
-    //% block="biały"
-    Bialy = 6
-}
-
-//% color="#C2185B" weight=98 icon="\uf091" block="Zwycięstwo"
 namespace zwyciestwo {
     // ===== silnik pokazu (bez bloczków) =====
     function cmd(at: Position, c: string) {
@@ -135,36 +106,9 @@ namespace zwyciestwo {
     }
 
     /**
-     * Jeden fajerwerk: wybierz kształt i kolor
-     */
-    //% block="fajerwerk $ksztalt kolor $kolor"
-    export function fajerwerk(ksztalt: KsztaltFajerwerku, kolor: KolorFajerwerku) {
-        wybuch(ksztalt, kolor)
-    }
-
-    /**
-     * 12 fajerwerków w losowych kształtach i kolorach
-     */
-    //% block="wielkie fajerwerki"
-    export function wielkieFajerwerki() {
-        player.execute("weather clear")
-        for (let i = 0; i < 12; i++) {
-            wybuch(randint(0, 3), randint(0, 6))
-        }
-    }
-
-    /**
-     * Z nieba sypią się diamenty
-     */
-    //% block="deszcz diamentów"
-    export function deszczDiamentow() {
-        diamenty(5)
-    }
-
-    /**
      * Wielkie fajerwerki, a na koniec deszcz diamentów
      */
-    //% block="pokaz zwycięstwa"
+    //% blockHidden=true
     export function pokaz() {
         pokazWszystko()
     }
