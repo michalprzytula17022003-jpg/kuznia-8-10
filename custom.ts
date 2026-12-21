@@ -118,14 +118,7 @@ namespace kuznia {
      */
     //% block="fajerwerki"
     export function fajerwerki() {
-        player.execute("weather clear")
-        for (let i = 0; i < 20; i++) {
-            let miejsce = randpos(p(-16, 1, -16), p(16, 1, 16))
-            mobs.execute(mobs.target(LOCAL_PLAYER), miejsce, "summon fireworks_rocket ~ ~ ~")
-            mobs.execute(mobs.target(LOCAL_PLAYER), miejsce, "particle minecraft:totem_particle ~ ~12 ~")
-            mobs.execute(mobs.target(LOCAL_PLAYER), miejsce, "playsound firework.large_blast @a ~ ~12 ~")
-            loops.pause(300)
-        }
+        zwyciestwo.pokaz()
     }
 
     /**

@@ -10,7 +10,8 @@
         "main.ts",
         "README.md",
         "custom.ts",
-        "obrazki.ts"
+        "obrazki.ts",
+        "zwyciestwo.ts"
     ],
     "testFiles": [
         "test.ts"
@@ -22,5 +23,5 @@
     "supportedTargets": [
         "minecraft"
     ],
-    "version": "0.0.2"
+    "version": "0.0.3"
 }
